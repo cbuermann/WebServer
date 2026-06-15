@@ -1,0 +1,15 @@
+/////////////////////////////////////////////////
+// File: main.cpp
+// Author: Alex Buermann
+// Copyright 2026
+/////////////////////////////////////////////////
+
+#include "server.hpp"
+
+int main()
+{
+   Server server(8080);
+   server.run();
+
+   return 0;
+}
